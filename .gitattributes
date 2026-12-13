@@ -1,0 +1,18 @@
+* text=auto
+
+# Unity YAML
+*.unity text eol=lf merge=unityyamlmerge
+*.prefab text eol=lf merge=unityyamlmerge
+*.asset text eol=lf merge=unityyamlmerge
+*.mat text eol=lf merge=unityyamlmerge
+*.meta text eol=lf
+*.cs text eol=lf diff=csharp
+*.md text
+
+# Binary
+*.ttf binary
+*.png binary
+*.pdf binary
+*.pptx binary
+*.jpg binary
+*.otf binary
